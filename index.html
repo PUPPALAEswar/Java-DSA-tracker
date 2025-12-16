@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>30-Day Java DSA Progress Tracker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .week {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .week h2 {
+      color: #1e88e5;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin: 8px 0;
+    }
+    label {
+      cursor: pointer;
+    }
+    .done {
+      text-decoration: line-through;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🗓️ 30-Day Java DSA Roadmap Tracker</h1>
+
+<div class="week">
+  <h2>Week 1: Arrays</h2>
+  <ul>
+    <li><label><input type="checkbox" /> Second Largest Element</label></li>
+    <li><label><input type="checkbox" /> Reverse Array</label></li>
+    <li><label><input type="checkbox" /> Find Minimum & Maximum</label></li>
+    <li><label><input type="checkbox" /> Two Sum</label></li>
+    <li><label><input type="checkbox" /> Move Zeroes</label></li>
+    <li><label><input type="checkbox" /> Kadane’s Algorithm</label></li>
+    <li><label><input type="checkbox" /> Rotate Array</label></li>
+    <li><label><input type="checkbox" /> Remove Duplicates (Sorted)</label></li>
+    <li><label><input type="checkbox" /> Practice + Revise</label></li>
+    <li><label><input type="checkbox" /> Mock Revision & Clean Repo</label></li>
+  </ul>
+</div>
+
+<div class="week">
+  <h2>Week 2: Strings</h2>
+  <ul>
+    <li><label><input type="checkbox" /> Reverse String</label></li>
+    <li><label><input type="checkbox" /> Palindrome Check</label></li>
+    <li><label><input type="checkbox" /> Anagram</label></li>
+    <li><label><input type="checkbox" /> Longest Common Prefix</label></li>
+    <li><label><input type="checkbox" /> Count Vowels</label></li>
+    <li><label><input type="checkbox" /> Remove Duplicates</label></li>
+  </ul>
+</div>
+
+<div class="week">
+  <h2>Week 3: Linked List & Stack</h2>
+  <ul>
+    <li><label><input type="checkbox" /> Reverse Linked List</label></li>
+    <li><label><input type="checkbox" /> Detect Cycle</label></li>
+    <li><label><input type="checkbox" /> Stack using Array</label></li>
+    <li><label><input type="checkbox" /> Valid Parentheses</label></li>
+    <li><label><input type="checkbox" /> Next Greater Element</label></li>
+  </ul>
+</div>
+
+<div class="week">
+  <h2>Week 4: Queue, Sorting & Searching</h2>
+  <ul>
+    <li><label><input type="checkbox" /> Binary Search</label></li>
+    <li><label><input type="checkbox" /> Bubble / Selection / Insertion Sort</label></li>
+    <li><label><input type="checkbox" /> Merge Sort</label></li>
+    <li><label><input type="checkbox" /> Queue using Array</label></li>
+  </ul>
+</div>
+
+<script>
+  document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+    cb.addEventListener('change', function () {
+      if (this.checked) {
+        this.parentElement.classList.add('done');
+      } else {
+        this.parentElement.classList.remove('done');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
